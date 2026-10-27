@@ -24,7 +24,7 @@ import dns from 'node:dns'
 import net from 'node:net'
 
 
-const VERSION='3.2.0'
+const VERSION='3.2.1'
 const CACHE_TTL = parseInt(process.env.CACHE_TTL) || 86400
 const CACHE_CHECK = parseInt(process.env.CACHE_CHECK) || 3600
 const port = process.env.PORT || 3000
@@ -311,6 +311,6 @@ app.get('/', async (req, res) => {
   }
 })
 
-app.get('/418', (_, res) => res.status(418).send("I'm a teapot"))
+app.get('/coffee', (_, res) => res.status(418).send("I'm a teapot"))
 
 app.listen(port)
